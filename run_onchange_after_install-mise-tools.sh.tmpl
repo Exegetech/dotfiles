@@ -1,0 +1,5 @@
+#!/bin/sh
+
+# install the tools in ~/.config/mise/config.toml; reruns whenever it changes
+# mise config hash: {{ include "dot_config/mise/config.toml" | sha256sum }}
+/opt/homebrew/bin/mise install

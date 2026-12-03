@@ -1,17 +1,15 @@
 #!/bin/sh
 
 # check if homebrew is already installed
-if ! command -v /opt/homebrew/bin/brew &>/dev/null; then
+if ! command -v /opt/homebrew/bin/brew >/dev/null 2>&1; then
   echo "Installing Homebrew..."
   /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 else
   echo "Homebrew is already installed."
 fi
 
-# install brew packages
-/opt/homebrew/bin/brew bundle --no-lock --file=/dev/stdin <<EOF
-tap "homebrew/cask-fonts"
-tap "homebrew/services"
+# install brew packages (CLI tools and languages live in mise: ~/.config/mise/config.toml)
+/opt/homebrew/bin/brew bundle --file=- <<EOF
 tap "buo/cask-upgrade"
 brew "mas"
 
@@ -19,28 +17,13 @@ brew "mas"
 brew "zsh-autosuggestions"
 brew "zsh-syntax-highlighting"
 brew "git"
+brew "git-lfs"
+brew "bash"
 brew "tmux"
-brew "nvim"
-brew "koekeishiya/formulae/yabai"
-brew "koekeishiya/formulae/skhd"
-brew "starship"
+brew "reattach-to-user-namespace"
+brew "neovim"
 brew "chezmoi"
-brew "glow"
-
-# general tools
-brew "ripgrep"
-brew "bat"
-brew "jq"
-brew "eza"
-brew "just"
-brew "watchexec"
-
-# go tools
-brew "golang-migrate"
-brew "staticcheck"
-
-# node tools
-brew "nvm"
+brew "mise"
 
 # gui apps
 cask "alacritty"
