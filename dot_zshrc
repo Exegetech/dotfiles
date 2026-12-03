@@ -35,12 +35,6 @@ source $(brew --prefix)/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zs
 
 # go binaries
 # export PATH=$PATH:$(go env GOPATH)/bin
-export PATH=$HOME/development/flutter/bin:$PATH
-
-# export PATH="/opt/homebrew/opt/protobuf@3/bin:$PATH"
-
-# Dart protobuf
-export PATH="$PATH":"$HOME/.pub-cache/bin"
 
 ZSH_DISABLE_COMPFIX=true
 
