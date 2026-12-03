@@ -44,8 +44,6 @@ if [ -d "/opt/homebrew/opt/ruby/bin" ]; then
 fi
 export PATH=$HOME/.gem/bin:$PATH
 
-eval "$(starship init zsh)" # bootstrap starship shell
-
 # export PATH="/opt/homebrew/opt/protobuf@3/bin:$PATH"
 
 # Dart protobuf
@@ -56,3 +54,5 @@ ZSH_DISABLE_COMPFIX=true
 export PATH="$HOME/.local/bin:$PATH"
 
 eval "$(mise activate zsh)" # activate mise-managed tools, last so they win on PATH
+
+eval "$(starship init zsh)" # bootstrap starship shell (after mise, which installs it)
