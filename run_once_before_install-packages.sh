@@ -27,6 +27,7 @@ brew "mise"
 
 # gui apps
 cask "alacritty"
+cask "claude-code"
 cask "font-fira-code-nerd-font"
 cask "docker"
 cask "displaylink"

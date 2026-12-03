@@ -37,13 +37,6 @@ source $(brew --prefix)/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zs
 # export PATH=$PATH:$(go env GOPATH)/bin
 export PATH=$HOME/development/flutter/bin:$PATH
 
-# Flutter
-if [ -d "/opt/homebrew/opt/ruby/bin" ]; then
-  export PATH=/opt/homebrew/opt/ruby/bin:$PATH
-  export PATH=`gem environment gemdir`/bin:$PATH
-fi
-export PATH=$HOME/.gem/bin:$PATH
-
 # export PATH="/opt/homebrew/opt/protobuf@3/bin:$PATH"
 
 # Dart protobuf
