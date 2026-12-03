@@ -21,32 +21,6 @@
 - <kbd>Cmd</kbd> + <kbd>v</kbd>: paste
 - <kbd>Cmd</kbd> + <kbd>a</kbd>: select all
 
-## Skhd + Yabai
-
-**Between different windows on a monitor**
-
-- <kbd>Alt</kbd> + <kbd>h</kbd>: change window focus left
-- <kbd>Alt</kbd> + <kbd>j</kbd>: change window focus down
-- <kbd>Alt</kbd> + <kbd>k</kbd>: change window focus up
-- <kbd>Alt</kbd> + <kbd>l</kbd>: change window focus right
-- <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>h</kbd>: swap window left
-- <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>j</kbd>: swap window down
-- <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>k</kbd>: swap window up
-- <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>l</kbd>: swap window right
-- <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>f</kbd>: toggle full screen window
-- <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>b</kbd>: rebalance windows
-
-**Between different monitors**
-
-- <kbd>Alt</kbd> + <kbd>w</kbd>: change monitor focus up
-- <kbd>Alt</kbd> + <kbd>a</kbd>: change monitor focus left
-- <kbd>Alt</kbd> + <kbd>s</kbd>: change monitor focus down
-- <kbd>Alt</kbd> + <kbd>d</kbd>: change monitor focus right
-- <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>w</kbd>: move window to monitor up
-- <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>a</kbd>: move window to monitor left
-- <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>s</kbd>: move window to monitor down
-- <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>d</kbd>: move window to monitor right
-
 ## Tmux
 
 - <kbd>Ctrl</kbd> + <kbd>b</kbd>, <kbd>c</kbd>: create a new pane in a new tab
