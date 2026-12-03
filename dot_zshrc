@@ -1,4 +1,4 @@
-autoload -Uz compinit && compinit # loads completion modules
+autoload -U compinit && compinit -i
 setopt AUTO_MENU                  # show completikon menu on tab press
 setopt ALWAYS_TO_END              # move cursor after completion
 setopt COMPLETE_ALIASES           # allow asujtocompletion for aliases
@@ -39,7 +39,26 @@ export NVM_DIR="$HOME/.nvm"
 [ -s "/opt/homebrew/opt/nvm/etc/bash_completion.d/nvm" ] && \. "/opt/homebrew/opt/nvm/etc/bash_completion.d/nvm"  # This loads nvm bash_completion
 
 # go binaries
-export PATH=$PATH:$(go env GOPATH)/bin
+# export PATH=$PATH:$(go env GOPATH)/bin
+export PATH=$HOME/development/flutter/bin:$PATH
+
+# Flutter
+if [ -d "/opt/homebrew/opt/ruby/bin" ]; then
+  export PATH=/opt/homebrew/opt/ruby/bin:$PATH
+  export PATH=`gem environment gemdir`/bin:$PATH
+fi
+export PATH=$HOME/.gem/bin:$PATH
 
 eval "$(starship init zsh)" # bootstrap starship shell
 
+# export PATH="/opt/homebrew/opt/protobuf@3/bin:$PATH"
+
+# Dart protobuf
+export PATH="$PATH":"$HOME/.pub-cache/bin"
+export PATH="/opt/homebrew/opt/go@1.23/bin:$PATH"
+
+ZSH_DISABLE_COMPFIX=true
+
+. "$HOME/.local/bin/env"
+
+eval "$(mise activate zsh)" # activate mise-managed tools, last so they win on PATH
