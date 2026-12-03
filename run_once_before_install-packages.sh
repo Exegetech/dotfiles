@@ -38,7 +38,6 @@ cask "brave-browser"
 cask "protonvpn"
 cask "yubico-authenticator"
 cask "spotify"
-cask "signal"
 cask "whatsapp"
 cask "1password"
 
