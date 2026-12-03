@@ -33,11 +33,6 @@ alias kbs='glow -p ~/.local/share/chezmoi/KEYBOARD_SHORTCUTS.md'
 source $(brew --prefix)/share/zsh-autosuggestions/zsh-autosuggestions.zsh         # enable zsh auto-suggestions
 source $(brew --prefix)/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh # enable syntax highlighting
 
-# nvm
-export NVM_DIR="$HOME/.nvm"
-[ -s "/opt/homebrew/opt/nvm/nvm.sh" ] && \. "/opt/homebrew/opt/nvm/nvm.sh"                                        # This loads nvm
-[ -s "/opt/homebrew/opt/nvm/etc/bash_completion.d/nvm" ] && \. "/opt/homebrew/opt/nvm/etc/bash_completion.d/nvm"  # This loads nvm bash_completion
-
 # go binaries
 # export PATH=$PATH:$(go env GOPATH)/bin
 export PATH=$HOME/development/flutter/bin:$PATH
@@ -55,10 +50,9 @@ eval "$(starship init zsh)" # bootstrap starship shell
 
 # Dart protobuf
 export PATH="$PATH":"$HOME/.pub-cache/bin"
-export PATH="/opt/homebrew/opt/go@1.23/bin:$PATH"
 
 ZSH_DISABLE_COMPFIX=true
 
-. "$HOME/.local/bin/env"
+export PATH="$HOME/.local/bin:$PATH"
 
 eval "$(mise activate zsh)" # activate mise-managed tools, last so they win on PATH
