@@ -3,7 +3,7 @@
   email = swissarmybox@protonmail.ch
 
 [init]
-	defaultBranch = master
+	defaultBranch = main
 
 [includeIf "gitdir:~/Desktop/nodebotgithub"]
   path = .gitconfig-nodebot
